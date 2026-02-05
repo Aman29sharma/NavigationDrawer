@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- 🌸 Light Cream / Beige Theme -->
+    <color name="cream_light">#FFF8E1</color>        <!-- very light cream -->
+    <color name="cream_medium">#FFECB3</color>       <!-- soft beige -->
+    <color name="cream_dark">#FFE0B2</color>         <!-- warm cream -->
+
+    <!-- Primary colors (use in theme) -->
+    <color name="colorPrimary">#FFF8E1</color>
+    <color name="colorPrimaryVariant">#FFE0B2</color>
+    <color name="colorOnPrimary">#000000</color>
+
+    <!-- Secondary colors -->
+    <color name="colorSecondary">#D7CCC8</color>
+    <color name="colorSecondaryVariant">#BCAAA4</color>
+    <color name="colorOnSecondary">#000000</color>
+
+    <!-- Toolbar -->
+    <color name="toolbar_bg">#FFF8E1</color>
+    <color name="toolbar_text">#000000</color>
+
+    <!-- Navigation Drawer -->
+    <color name="drawer_bg">#FFFDF6</color>
+    <color name="drawer_item_text">#000000</color>
+    <color name="drawer_item_selected">#FFECB3</color>
+
+    <!-- Status bar -->
+    <color name="status_bar">#FFE0B2</color>
+
+    <!-- Divider / shadow -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Accent / highlight -->
+    <color name="accent">#FFB300</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+
+</resources>
